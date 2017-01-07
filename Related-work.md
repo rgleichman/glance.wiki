@@ -14,3 +14,4 @@ _Languages_ ([pdf](http://citeseerx.ist.psu.edu/viewdoc/download?doi=10.1.1.85.1
 * _Instant playful access to serious programming for non-programmers with a visual functional programming language_ ([pdf](http://www.cs.ru.nl/P.Achten/IFL2013/symposium_proceedings_IFL2013/ifl2013_submission_8.pdf))
 * _The “Physics” of Notations: Towards a Scientific Basis for Constructing Visual Notations in Software Engineering_ ([pdf](http://dev.dama.org.au/wp-content/uploads/2013/02/IEEE-TSE-35-5-November-December-2009-The-Physics-of-Notations-D.L.Moody_.pdf))
 * _I know what you did last summer: an investigation of how developers spend their time_ ([pdf](http://www.inf.usi.ch/faculty/lanza/Downloads/Mine2015b.pdf)) ([papers that cite it](https://scholar.google.com/scholar?cites=14130154900663939563&as_sdt=2005&sciodt=0,5&hl=en))
+* [Evidence-based programming language design](https://www.quorumlanguage.com/evidence.html)
