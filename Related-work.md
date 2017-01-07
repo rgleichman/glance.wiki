@@ -11,6 +11,7 @@ _Languages_ ([pdf](http://citeseerx.ist.psu.edu/viewdoc/download?doi=10.1.1.85.1
 * [Luna](http://www.luna-lang.org/)
 * [Sifflet](http://pages.iu.edu/~gdweber/software/sifflet/home.html)
 * [Autodesk 3ds Max Creation Graph](http://area.autodesk.com/blogs/the-3ds-max-blog/mcg-visual-functional-programming)
+* [Skov](https://github.com/nicolas-p/skov)
 
 ## Structural editors
 * [Lamdu](http://www.lamdu.org/)
