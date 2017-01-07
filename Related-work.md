@@ -9,6 +9,8 @@ _Languages_ ([pdf](http://citeseerx.ist.psu.edu/viewdoc/download?doi=10.1.1.85.1
 
 ## Other functional visual programming languages
 * [Luna](http://www.luna-lang.org/)
+* [Sifflet](http://pages.iu.edu/~gdweber/software/sifflet/home.html)
+* [Autodesk 3ds Max Creation Graph](http://area.autodesk.com/blogs/the-3ds-max-blog/mcg-visual-functional-programming)
 
 ## Links, papers, and resources
 * _Instant playful access to serious programming for non-programmers with a visual functional programming language_ ([pdf](http://www.cs.ru.nl/P.Achten/IFL2013/symposium_proceedings_IFL2013/ifl2013_submission_8.pdf))
