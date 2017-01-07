@@ -12,6 +12,10 @@ _Languages_ ([pdf](http://citeseerx.ist.psu.edu/viewdoc/download?doi=10.1.1.85.1
 * [Sifflet](http://pages.iu.edu/~gdweber/software/sifflet/home.html)
 * [Autodesk 3ds Max Creation Graph](http://area.autodesk.com/blogs/the-3ds-max-blog/mcg-visual-functional-programming)
 
+## Structural editors
+* [Lamdu](http://www.lamdu.org/)
+* [Unison](http://unisonweb.org/)
+
 ## Links, papers, and resources
 * _Instant playful access to serious programming for non-programmers with a visual functional programming language_ ([pdf](http://www.cs.ru.nl/P.Achten/IFL2013/symposium_proceedings_IFL2013/ifl2013_submission_8.pdf))
 * _The “Physics” of Notations: Towards a Scientific Basis for Constructing Visual Notations in Software Engineering_ ([pdf](http://dev.dama.org.au/wp-content/uploads/2013/02/IEEE-TSE-35-5-November-December-2009-The-Physics-of-Notations-D.L.Moody_.pdf))
