@@ -1,0 +1,1 @@
+If you have not already, please first read the [Getting Started](../blob/master/README.md#getting-started) section of the README in order to understand Glance's visual syntax.
