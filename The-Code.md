@@ -4,7 +4,7 @@ The page provides a brief overview of the current code architecture of Glance, a
 
 Currently the Glance executable produces a 2D SVG image when given a textual Haskell source file.
 
-The high level pipeline is that the Haskell source file is parsed by a library ([haskell-src-exts](https://hackage.haskell.org/package/haskell-src-exts)) which returns a syntax tree for each function. The syntax tree is then translated into a **syntax graph**, and syntax graph is then rendered into an image.
+The high level pipeline is that the Haskell source file is parsed by a library ([haskell-src-exts](https://hackage.haskell.org/package/haskell-src-exts)) which returns a syntax tree for each function. The syntax tree is then translated into a **syntax graph**, and the syntax graph is then rendered into an image.
 
 The syntax graph is a graphical representation of the Haskell syntax. The nodes of the syntax graph are the basic elements of Haskell syntax such as function composition, case expressions (pattern matching), and guards (`if` and `else if`). The edges in the syntax graph represent variables and expression results. For example, If two things are connected by edges in the syntax graph, then when the function is called, those two things will have the same value.
 
